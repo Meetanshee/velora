@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Your Cart | Velora</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/cart.css"
+    >
+<!-- ================= GOOGLE FONTS ================= -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- ================= FONT AWESOME ================= -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="/" class="logo">
+
+            <img
+                src="/images/velora-ss-logo1.png"
+                alt="Velora"
+            >
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="/">
+                Home
+            </a>
+
+            <a href="/shop">
+                Products
+            </a>
+
+            
+
+            <a href="/track-order">
+                Track Order
+            </a>
+
+            <a href="/reviews">
+                Review & Earn
+            </a>
+
+            <a href="/contact">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <a
+                href="/account"
+                class="account-icon"
+            >
+               <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a
+                href="/cart"
+                class="cart-icon active"
+            >
+                🛒
+
+                <span id="navCartCount">
+                    0
+                </span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="cart-page">
+
+
+        <!-- HEADING -->
+
+        <section class="cart-heading">
+
+            <span class="eyebrow">
+                VELORA SHOPPING CART
+            </span>
+
+            <h1>
+                Your <span>Cart</span>
+            </h1>
+
+            <p>
+                Review your selected bottles before
+                placing your order.
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             CART CONTENT
+        ========================== -->
+
+        <section
+            class="cart-layout"
+            id="cartLayout"
+        >
+
+
+            <!-- =====================
+                 LEFT SIDE
+            ====================== -->
+
+            <div class="cart-products">
+
+
+                <div class="cart-topbar">
+
+                    <h2>
+                        Selected Products
+                    </h2>
+
+                    <a href="/shop">
+                        ← Continue Shopping
+                    </a>
+
+                </div>
+
+
+                <div
+                    id="cartProductList"
+                    class="cart-product-list"
+                >
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================
+                 RIGHT SIDE
+            ====================== -->
+
+            <aside class="order-summary">
+
+
+                <div class="summary-heading">
+
+                    <span>
+                        ORDER SUMMARY
+                    </span>
+
+                    <h2>
+                        Your Order
+                    </h2>
+
+                </div>
+
+
+                <div class="summary-details">
+
+
+                    <div class="summary-row">
+
+                        <span>
+                            Total Bunches
+                        </span>
+
+                        <strong id="totalBunches">
+                            0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>
+                            Total Bottles
+                        </span>
+
+                        <strong id="totalBottles">
+                            0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>
+                            Delivery
+                        </span>
+
+                        <strong class="free">
+                            To be calculated
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="grandTotal">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+                <!-- BUSINESS DESIGN -->
+
+                <div
+                    class="business-design"
+                    id="businessDesign"
+                >
+
+                    <span>
+                        BUSINESS ACCOUNT
+                    </span>
+
+                    <h3>
+                        Bottle Design
+                    </h3>
+
+                    <p>
+                        Choose the bottle design for
+                        your order.
+                    </p>
+
+
+                    <div class="design-grid">
+
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="cartDesign"
+                                value="round"
+                                checked
+                            >
+
+                            <span class="design-shape round">
+                            </span>
+
+                            <small>
+                                Round
+                            </small>
+
+                        </label>
+
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="cartDesign"
+                                value="triangular"
+                            >
+
+                            <span class="design-shape triangle">
+                            </span>
+
+                            <small>
+                                Triangle
+                            </small>
+
+                        </label>
+
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="cartDesign"
+                                value="square"
+                            >
+
+                            <span class="design-shape square">
+                            </span>
+
+                            <small>
+                                Square
+                            </small>
+
+                        </label>
+
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="cartDesign"
+                                value="custom"
+                            >
+
+                            <span class="design-shape custom">
+                                +
+                            </span>
+
+                            <small>
+                                Custom
+                            </small>
+
+                        </label>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PLACE ORDER -->
+
+                <button
+                    type="button"
+                    id="placeOrderBtn"
+                    class="place-order-btn"
+                >
+
+                    Place Order
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+
+                <p class="secure-note">
+                    Your order details will be securely
+                    processed by Velora.
+                </p>
+
+
+            </aside>
+
+        </section>
+
+
+
+        <!-- =========================
+             EMPTY CART
+        ========================== -->
+
+        <section
+            id="emptyCart"
+            class="empty-cart"
+        >
+
+            <div class="empty-icon">
+                🛒
+            </div>
+
+            <h2>
+                Your Cart Is Empty
+            </h2>
+
+            <p>
+                Looks like you haven't added any
+                Velora bottles yet.
+            </p>
+
+            <a href="/shop">
+                Explore Products →
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         ORDER MODAL
+    ========================== -->
+
+    <div
+        id="orderModal"
+        class="order-modal"
+    >
+
+        <div class="modal-card">
+
+            <button
+                type="button"
+                id="closeModal"
+                class="close-modal"
+            >
+                ×
+            </button>
+
+
+            <div class="modal-icon">
+                ✓
+            </div>
+
+
+            <span class="eyebrow">
+                ORDER CONFIRMATION
+            </span>
+
+
+            <h2>
+                Ready to Place Order?
+            </h2>
+
+
+            <p>
+                Please review your order details
+                before confirming.
+            </p>
+
+
+            <div
+                id="modalDetails"
+                class="modal-details"
+            >
+            </div>
+
+
+            <button
+                type="button"
+                id="confirmOrder"
+                class="confirm-btn"
+            >
+                Confirm & Place Order
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         TOAST
+    ========================== -->
+
+    <div
+        id="toast"
+        class="toast"
+    >
+        <span>✓</span>
+
+        <p id="toastText">
+            Updated
+        </p>
+
+    </div>
+
+
+
+    <script src="/js/cart.js"></script>
+
+</body>
+
+</html>

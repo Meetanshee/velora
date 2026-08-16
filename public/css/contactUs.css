@@ -1,0 +1,177 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0
+}
+html{
+    scroll-behavior:smooth
+}
+
+body{
+min-height:100vh;
+font-family:"Montserrat",sans-serif;
+color:#fff;
+background:
+linear-gradient(90deg,rgba(3,18,43,.94) 0%,rgba(5,28,61,.78) 45%,rgba(4,20,45,.48) 100%),
+url("/images/velora-contact-us-bg.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+}
+
+.contact-page{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column
+}
+.outercontainer{
+width:100%;
+max-width:1250px;
+margin:auto;
+padding:150px 40px 90px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.heading{
+    max-width:760px;
+    margin-bottom:65px;
+    text-align:center
+}
+.heading .heading-text
+{
+    margin-bottom:14px;
+    color:#d4af37;
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:4px
+}
+
+.heading h1{
+    margin-bottom:22px;
+    font-family:"Cormorant Garamond",serif;
+    font-size:clamp(55px,7vw,82px);
+    font-weight:600;
+    line-height:.9
+}
+
+.heading h1 span{
+    color:#d4af37
+}
+
+.heading>p:last-child
+{
+    max-width:620px;
+    margin:auto;
+    color:rgba(255,255,255,.72);
+    font-size:14px;
+    line-height:1.8
+}
+
+.contactcards
+{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px
+}
+.insidecard{
+min-height:260px;
+padding:32px 22px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+border:1px solid rgba(212,175,55,.3);
+border-radius:14px;
+background:rgba(4,25,55,.62);
+backdrop-filter:blur(12px);
+-webkit-backdrop-filter:blur(12px);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 15px 35px rgba(0,0,0,.22);
+transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease,background .3s ease;
+}
+.insidecard:hover{
+    transform:translateY(-8px);
+    border-color:rgba(212,175,55,.8);
+    background:rgba(7,38,79,.78);
+    box-shadow:0 18px 45px rgba(0,0,0,.3),0 0 28px rgba(212,175,55,.14)
+}
+
+.contact-icon{
+    position:relative;
+    width:68px;
+    height:68px;
+    margin-bottom:22px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#d4af37;
+    font-size:25px;
+border:1px solid rgba(212,175,55,.3);
+    border-radius:50%;
+}
+
+.contact-icon i{
+    position:relative;
+    z-index:2
+}
+.insidecard h2
+{
+    margin-bottom:9px;
+    font-family:"Cormorant Garamond",serif;
+    font-size:26px;
+    font-weight:600
+}
+.insidecard p{
+    margin-bottom:8px;
+    color:rgba(255,255,255,.58);
+    font-size:11px
+}
+.insidecard a,.location-text{
+    color:#d4af37;
+    font-size:11px;
+    font-weight:500;
+    text-decoration:none;
+    word-break:break-word
+}
+.insidecard a:hover{
+    color:#f0d477
+}
+
+.footer{
+width:100%;
+margin-top:auto;
+padding:25px 20px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:25px;
+border-top:1px solid rgba(212,175,55,.22);
+background:rgba(2,17,40,.72);
+backdrop-filter:blur(10px);
+text-align:center;
+}
+.footer p{
+    color:#d4af37;
+    font-size:10px;
+    letter-spacing:3px
+}
+.footer span{
+    color:rgba(255,255,255,.45);
+    font-size:10px
+}
+
+@media(max-width:1000px){
+.contactcards{grid-template-columns:repeat(2,1fr)}
+.outercontainer{padding:130px 35px 70px}
+}
+@media(max-width:600px){
+body{background-attachment:scroll}
+.outercontainer{padding:110px 20px 60px}
+.heading{margin-bottom:45px}.heading h1{font-size:52px}.heading>p:last-child{font-size:12px}
+.contactcards{grid-template-columns:1fr}.insidecard{min-height:230px}
+.footer{flex-direction:column;gap:10px}
+}

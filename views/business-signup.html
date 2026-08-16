@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Business Sign Up | Velora</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/business-signup.css"
+    >
+</head>
+
+<body>
+
+    <main class="business-signup-page">
+
+        <!-- =========================
+             LEFT BRAND PANEL
+        ========================== -->
+
+        <section class="signup-brand">
+
+            <div class="brand-content">
+
+                <a href="/" class="brand-logo">
+
+                    <img
+                        src="/images/velora-ss-logo1.png"
+                        alt="Velora"
+                    >
+
+                </a>
+
+                <span class="brand-eyebrow">
+                    VELORA BUSINESS
+                </span>
+
+                <div class="brand-divider"></div>
+
+                <h1>
+                    Crafted for
+                    <br>
+                    <span>Your Business.</span>
+                </h1>
+
+                <p class="brand-description">
+                    Bring the Velora experience to your
+                    hotel, restaurant, café or business with
+                    premium water designed around your brand.
+                </p>
+
+
+                <!-- BUSINESS BENEFITS -->
+
+                <div class="business-highlights">
+
+                    <div class="highlight-item">
+
+                        <span class="highlight-icon">
+                            ✦
+                        </span>
+
+                        <div>
+                            <h3>
+                                Premium Business Range
+                            </h3>
+
+                            <p>
+                                Explore bottles made for businesses.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="highlight-item">
+
+                        <span class="highlight-icon">
+                            ✦
+                        </span>
+
+                        <div>
+                            <h3>
+                                Custom Bottle Designs
+                            </h3>
+
+                            <p>
+                                Choose a design that fits your brand.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             RIGHT FORM PANEL
+        ========================== -->
+
+        <section class="business-form-panel">
+
+            <div class="form-container">
+
+                <div class="form-heading">
+
+                    <span class="form-eyebrow">
+                        BUSINESS ACCOUNT
+                    </span>
+
+                    <h2>
+                        Register Your Business
+                    </h2>
+
+                    <p>
+                        Tell us a little about your business
+                        to get started with Velora.
+                    </p>
+
+                </div>
+
+
+                <form
+                    action="/signup/business"
+                    method="POST"
+                    class="business-form"
+                >
+
+
+                    <!-- =========================
+                         BUSINESS DETAILS
+                    ========================== -->
+
+                    <div class="form-section-title">
+
+                        <span>01</span>
+
+                        <h3>
+                            Business Details
+                        </h3>
+
+                    </div>
+
+
+                    <!-- BUSINESS TYPE -->
+
+                    <div class="form-group">
+
+                        <label for="businessType">
+                            Business Type
+                        </label>
+
+                        <select
+                            id="businessType"
+                            name="businessType"
+                            required
+                        >
+
+                            <option
+                                value=""
+                                selected
+                                disabled
+                            >
+                                Select business type
+                            </option>
+
+                            <option value="hotel">
+                                Hotel
+                            </option>
+
+                            <option value="restaurant">
+                                Restaurant
+                            </option>
+
+                            <option value="cafe">
+                                Café
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- BUSINESS NAME -->
+
+                    <div class="form-group">
+
+                        <label for="businessName">
+                            Business Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="businessName"
+                            name="businessName"
+                            placeholder="Enter your business name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ADDRESS -->
+
+                    <div class="form-group">
+
+                        <label for="address">
+                            Business Address
+                        </label>
+
+                        <textarea
+                            id="address"
+                            name="address"
+                            rows="2"
+                            placeholder="Enter complete business address"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- CITY / STATE / PINCODE -->
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="city">
+                                City
+                            </label>
+
+                            <input
+                                type="text"
+                                id="city"
+                                name="city"
+                                placeholder="City"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="state">
+                                State
+                            </label>
+
+                            <input
+                                type="text"
+                                id="state"
+                                name="state"
+                                placeholder="State"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="pincode">
+                                Pincode
+                            </label>
+
+                            <input
+                                type="text"
+                                id="pincode"
+                                name="pincode"
+                                placeholder="Pincode"
+                                inputmode="numeric"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================
+                         OWNER DETAILS
+                    ========================== -->
+
+                    <div class="form-section-title owner-section">
+
+                        <span>02</span>
+
+                        <h3>
+                            Owner / Contact Details
+                        </h3>
+
+                    </div>
+
+
+                    <!-- OWNER NAME -->
+
+                    <div class="form-group">
+
+                        <label for="ownerName">
+                            Owner Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="ownerName"
+                            name="ownerName"
+                            placeholder="Enter owner's full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter business email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter contact number"
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- =========================
+                         ACCOUNT SECURITY
+                    ========================== -->
+
+                    <div class="form-section-title security-section">
+
+                        <span>03</span>
+
+                        <h3>
+                            Account Security
+                        </h3>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword('password', this)"
+                                aria-label="Show password"
+                            >
+                                ◉
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword('confirmPassword', this)"
+                                aria-label="Show password"
+                            >
+                                ◉
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TERMS -->
+
+                    <div class="terms-row">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required
+                        >
+
+                        <label for="terms">
+
+                            I agree to Velora's
+                            <a href="#">
+                                Terms &amp; Conditions
+                            </a>
+                            and
+                            <a href="#">
+                                Privacy Policy
+                            </a>.
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        class="create-account-button"
+                    >
+
+                        Create Business Account
+
+                        <span>
+                            →
+                        </span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- FOOTER -->
+
+                <div class="form-footer">
+
+                    <p>
+
+                        Already have a Velora account?
+
+                        <a href="/login">
+                            Sign In
+                        </a>
+
+                    </p>
+
+
+                    <a
+                        href="/signup"
+                        class="back-link"
+                    >
+                        ← Back to account type
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function togglePassword(inputId, button) {
+
+            const input =
+                document.getElementById(inputId);
+
+            if (input.type === "password") {
+
+                input.type = "text";
+
+            } else {
+
+                input.type = "password";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

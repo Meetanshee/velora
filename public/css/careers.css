@@ -1,0 +1,209 @@
+/* ================================
+   Velora Careers Page
+   ================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background:
+        radial-gradient(circle at top left, rgba(124, 92, 255, 0.25), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(0, 194, 255, 0.18), transparent 35%),
+        #0b1020;
+    color: #ffffff;
+}
+
+/* Form Container */
+.career-form {
+    width: 100%;
+    max-width: 520px;
+    padding: 42px;
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+/* Heading */
+.career-form h1 {
+    text-align: center;
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 35px;
+
+    background: linear-gradient(135deg, #ffffff, #a9b8ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Labels */
+.career-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #dce2ff;
+}
+
+/* Inputs */
+.career-form input {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    margin-bottom: 22px;
+
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 12px;
+
+    outline: none;
+    background: rgba(255, 255, 255, 0.07);
+    color: #ffffff;
+
+    font-size: 0.95rem;
+
+    transition: 0.25s ease;
+}
+
+/* Input Placeholder */
+.career-form input::placeholder {
+    color: #9ca6c5;
+}
+
+/* Input Focus */
+.career-form input:focus {
+    border-color: #7c5cff;
+    background: rgba(255, 255, 255, 0.1);
+
+    box-shadow:
+        0 0 0 3px rgba(124, 92, 255, 0.15),
+        0 0 20px rgba(124, 92, 255, 0.12);
+}
+
+/* File Input */
+.career-form input[type="file"] {
+    height: auto;
+    padding: 13px;
+    cursor: pointer;
+    color: #c8d0ec;
+}
+
+/* File Upload Button */
+.career-form input[type="file"]::file-selector-button {
+    border: none;
+    padding: 9px 14px;
+    margin-right: 12px;
+
+    border-radius: 8px;
+
+    background: #7c5cff;
+    color: #ffffff;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.career-form input[type="file"]::file-selector-button:hover {
+    background: #6947f5;
+}
+
+/* Submit Button */
+.career-form button {
+    width: 100%;
+    height: 54px;
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #7c5cff,
+        #5b7cff
+    );
+
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(92, 82, 255, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.career-form button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 30px rgba(92, 82, 255, 0.45);
+
+    background: linear-gradient(
+        135deg,
+        #8b6cff,
+        #6689ff
+    );
+}
+
+/* Button Click */
+.career-form button:active {
+    transform: translateY(0);
+}
+
+/* ================================
+   Responsive Design
+   ================================ */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    .career-form {
+        padding: 30px 22px;
+        border-radius: 20px;
+    }
+
+    .career-form h1 {
+        font-size: 1.9rem;
+        margin-bottom: 28px;
+    }
+
+    .career-form input {
+        height: 48px;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 380px) {
+
+    .career-form {
+        padding: 25px 18px;
+    }
+
+    .career-form h1 {
+        font-size: 1.7rem;
+    }
+}

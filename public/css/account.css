@@ -1,0 +1,1196 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    font-family:
+        'Montserrat',
+        sans-serif;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #020b1b,
+            #041b3d,
+            #020b1b
+        );
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+    height: 86px;
+
+    padding: 0 6%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.07);
+
+    background:
+        rgba(2,12,29,0.84);
+
+    backdrop-filter: blur(14px);
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+.logo {
+
+    text-decoration: none;
+
+    position: relative;
+
+    top: 5px;
+}
+
+
+.logo img {
+
+    width: 165px;
+
+    display: block;
+}
+
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+}
+
+
+.nav-links a {
+
+    position: relative;
+
+    color:
+        rgba(255,255,255,0.78);
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+    font-weight: 500;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.6px;
+
+    transition:
+        color 0.25s ease;
+}
+
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -8px;
+
+    width: 0;
+
+    height: 1px;
+
+    background: #d8af4d;
+
+    transition:
+        width 0.25s ease;
+}
+
+
+.nav-links a:hover {
+
+    color: #d8af4d;
+}
+
+
+.nav-links a:hover::after {
+
+    width: 100%;
+}
+
+
+/* =========================
+   NAV ACTIONS
+========================= */
+
+.nav-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.account-icon,
+.cart-icon {
+
+    position: relative;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 20px;
+
+    transition:
+        color 0.25s ease;
+}
+
+
+.account-icon:hover,
+.cart-icon:hover {
+
+    color: #d8af4d;
+}
+
+
+.cart-icon small {
+
+    position: absolute;
+
+    top: -8px;
+
+    right: -9px;
+
+    width: 15px;
+
+    height: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #d8af4d;
+
+    color: #07172e;
+
+    font-size: 7px;
+
+    font-weight: 700;
+}
+
+
+/* =========================
+   ACCOUNT PAGE
+========================= */
+
+.account-page {
+
+    position: relative;
+
+    max-width: 1050px;
+
+    margin: auto;
+
+    padding:
+        70px 25px 90px;
+
+    overflow: hidden;
+}
+
+
+.account-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    border-radius: 50%;
+
+    top: 50px;
+
+    right: -300px;
+
+    background:
+        rgba(216,175,77,0.045);
+
+    filter: blur(110px);
+
+    pointer-events: none;
+}
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.page-heading {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+
+.eyebrow {
+
+    color: #d8af4d;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    letter-spacing: 5px;
+}
+
+
+.page-heading h1 {
+
+    margin-top: 10px;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size:
+        clamp(45px,5vw,64px);
+
+    line-height: 1;
+
+    font-weight: 600;
+}
+
+
+.page-heading h1 span {
+
+    color: #d8af4d;
+}
+
+
+.page-heading p {
+
+    max-width: 570px;
+
+    margin:
+        15px auto 0;
+
+    color:
+        rgba(255,255,255,0.5);
+
+    font-size: 11px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    padding: 27px 30px;
+
+    border:
+        1px solid rgba(216,175,77,0.22);
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(216,175,77,0.065),
+            rgba(7,31,66,0.75)
+        );
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,0.22);
+}
+
+
+/* =========================
+   AVATAR
+========================= */
+
+.profile-avatar {
+
+    width: 68px;
+
+    height: 68px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border:
+        1px solid #d8af4d;
+
+    border-radius: 50%;
+
+    background:
+        rgba(216,175,77,0.08);
+
+    color: #d8af4d;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 32px;
+
+    font-weight: 600;
+
+    box-shadow:
+        0 0 25px rgba(216,175,77,0.07);
+}
+
+
+/* =========================
+   PROFILE INFO
+========================= */
+
+.profile-info {
+
+    flex: 1;
+}
+
+
+.account-label {
+
+    color: #d8af4d;
+
+    font-size: 8px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+
+.profile-info h2 {
+
+    margin-top: 4px;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 30px;
+
+    font-weight: 600;
+}
+
+
+.profile-info p {
+
+    margin-top: 2px;
+
+    color:
+        rgba(255,255,255,0.43);
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   EDIT BUTTON
+========================= */
+
+.edit-button {
+
+    min-width: 120px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border:
+        1px solid rgba(216,175,77,0.55);
+
+    border-radius: 6px;
+
+    color: #d8af4d;
+
+    background:
+        rgba(216,175,77,0.025);
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.edit-button:hover {
+
+    background: #d8af4d;
+
+    color: #07172e;
+
+    box-shadow:
+        0 8px 25px rgba(216,175,77,0.15);
+}
+
+
+/* =========================
+   INFORMATION GRID
+========================= */
+
+.information-grid {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+
+    margin-top: 18px;
+}
+
+
+/* =========================
+   INFO CARD
+========================= */
+
+.info-card {
+
+    padding: 27px;
+
+    border:
+        1px solid rgba(255,255,255,0.08);
+
+    border-radius: 10px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.info-card:hover {
+
+    border-color:
+        rgba(216,175,77,0.22);
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================
+   CARD HEADING
+========================= */
+
+.card-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding-bottom: 20px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.07);
+}
+
+
+.card-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border:
+        1px solid rgba(216,175,77,0.4);
+
+    border-radius: 50%;
+
+    color: #d8af4d;
+
+    background:
+        rgba(216,175,77,0.05);
+
+    font-size: 15px;
+}
+
+
+.card-heading span {
+
+    color: #d8af4d;
+
+    font-size: 7px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+
+.card-heading h2 {
+
+    margin-top: 3px;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 23px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.details {
+
+    padding-top: 5px;
+}
+
+
+.detail-item {
+
+    padding:
+        14px 0;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.05);
+}
+
+
+.detail-item:last-child {
+
+    border-bottom: none;
+}
+
+
+.detail-item span {
+
+    display: block;
+
+    color:
+        rgba(255,255,255,0.3);
+
+    font-size: 7px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+}
+
+
+.detail-item strong {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color:
+        rgba(255,255,255,0.82);
+
+    font-size: 10px;
+
+    font-weight: 500;
+
+    word-break: break-word;
+}
+
+
+/* STATUS */
+
+.detail-item strong.status {
+
+    color: #7fcf72;
+
+}
+
+
+/* =========================
+   BUSINESS CARD
+========================= */
+
+.business-card {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 18px;
+
+    padding: 25px 27px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    border:
+        1px solid rgba(216,175,77,0.14);
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            100deg,
+            rgba(7,31,66,0.8),
+            rgba(216,175,77,0.025)
+        );
+}
+
+
+.business-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    flex: 1;
+}
+
+
+.business-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border:
+        1px solid rgba(216,175,77,0.4);
+
+    border-radius: 50%;
+
+    color: #d8af4d;
+
+    font-size: 17px;
+}
+
+
+.business-heading span {
+
+    color: #d8af4d;
+
+    font-size: 7px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+
+.business-heading h2 {
+
+    margin-top: 3px;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 24px;
+
+    font-weight: 600;
+}
+
+
+.business-message {
+
+    flex: 1;
+}
+
+
+.business-message p {
+
+    color:
+        rgba(255,255,255,0.36);
+
+    font-size: 9px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   BUSINESS BUTTON
+========================= */
+
+.business-button {
+
+    min-width: 175px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    border:
+        1px solid rgba(216,175,77,0.45);
+
+    border-radius: 6px;
+
+    color: #d8af4d;
+
+    font-size: 8px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+
+.business-button span {
+
+    font-size: 15px;
+}
+
+
+.business-button:hover {
+
+    background: #d8af4d;
+
+    color: #07172e;
+}
+
+
+/* =========================
+   QUICK ACTIONS
+========================= */
+
+.quick-section {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 45px;
+}
+
+
+.quick-section > h2 {
+
+    margin-bottom: 17px;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 28px;
+
+    font-weight: 600;
+}
+
+
+.quick-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 13px;
+}
+
+
+.quick-card {
+
+    min-height: 95px;
+
+    padding: 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    border:
+        1px solid rgba(255,255,255,0.08);
+
+    border-radius: 8px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease;
+}
+
+
+.quick-card:hover {
+
+    transform:
+        translateY(-3px);
+
+    border-color:
+        rgba(216,175,77,0.3);
+}
+
+
+.quick-icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border:
+        1px solid rgba(216,175,77,0.35);
+
+    border-radius: 50%;
+
+    color: #d8af4d;
+
+    font-size: 14px;
+}
+
+
+.quick-card div:nth-child(2) {
+
+    flex: 1;
+}
+
+
+.quick-card h3 {
+
+    color: #ffffff;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+.quick-card p {
+
+    margin-top: 3px;
+
+    color:
+        rgba(255,255,255,0.35);
+
+    font-size: 8px;
+
+    line-height: 1.5;
+}
+
+
+.quick-card > span {
+
+    color: #d8af4d;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.logout-area {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 35px;
+
+    text-align: center;
+}
+
+
+.logout-button {
+
+    border: none;
+
+    background: transparent;
+
+    color:
+        rgba(255,255,255,0.32);
+
+    cursor: pointer;
+
+    font-family:
+        'Montserrat',
+        sans-serif;
+
+    font-size: 9px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    transition:
+        color 0.25s ease;
+}
+
+
+.logout-button:hover {
+
+    color: #d8af4d;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    padding: 25px;
+
+    text-align: center;
+
+    border-top:
+        1px solid rgba(255,255,255,0.06);
+
+    color:
+        rgba(255,255,255,0.25);
+
+    font-size: 9px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .nav-links {
+
+        gap: 15px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .navbar {
+
+        padding: 0 25px;
+    }
+
+    .nav-links {
+
+        display: none;
+    }
+
+    .account-page {
+
+        padding:
+            55px 20px 70px;
+    }
+
+    .information-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .business-card {
+
+        flex-wrap: wrap;
+    }
+
+    .business-heading,
+    .business-message {
+
+        flex: 1 1 45%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .profile-card {
+
+        flex-wrap: wrap;
+
+        padding: 22px;
+    }
+
+    .edit-button {
+
+        width: 100%;
+    }
+
+    .quick-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .business-card {
+
+        display: block;
+    }
+
+    .business-message {
+
+        margin-top: 15px;
+    }
+
+    .business-button {
+
+        width: 100%;
+
+        margin-top: 18px;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .page-heading h1 {
+
+        font-size: 45px;
+    }
+
+    .profile-avatar {
+
+        width: 58px;
+
+        height: 58px;
+    }
+
+    .profile-info h2 {
+
+        font-size: 25px;
+    }
+
+    .info-card {
+
+        padding: 22px;
+    }
+
+}

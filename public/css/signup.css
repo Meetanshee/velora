@@ -1,0 +1,591 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+
+    background: #020d20;
+
+    color: #ffffff;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.signup-page {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 45% 55%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #020b1b,
+            #071d42,
+            #020b1b
+        );
+}
+
+
+/* =========================
+   LEFT BRAND SECTION
+========================= */
+
+.signup-brand {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 70px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            rgba(30, 83, 155, 0.45),
+            transparent 45%
+        ),
+        linear-gradient(
+            145deg,
+            #031027,
+            #06265a,
+            #020c1d
+        );
+
+}
+
+
+/* subtle gold glow */
+
+.signup-brand::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 380px;
+    height: 380px;
+
+    border-radius: 50%;
+
+    background: rgba(215, 171, 70, 0.08);
+
+    filter: blur(80px);
+
+    bottom: -150px;
+    left: -120px;
+}
+
+
+/* =========================
+   BRAND CONTENT
+========================= */
+
+.brand-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 540px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.brand-logo img {
+
+    width: 230px;
+
+    max-width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    margin: 0 auto 12px;
+}
+
+
+.brand-tagline {
+
+    color: #d8af4d;
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+    font-weight: 500;
+}
+
+
+.brand-divider {
+
+    width: 120px;
+
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d8af4d,
+        transparent
+    );
+
+    margin: 28px auto;
+}
+
+
+/* =========================
+   BRAND HEADING
+========================= */
+
+.brand-content h1 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(38px, 4vw, 58px);
+
+    line-height: 1.05;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    letter-spacing: 1px;
+}
+
+
+.brand-description {
+
+    max-width: 430px;
+
+    margin: 25px auto 0;
+
+    color: rgba(255, 255, 255, 0.68);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.brand-features {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 42px;
+}
+
+
+.brand-feature {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+
+.brand-feature span {
+
+    color: #d8af4d;
+
+    font-size: 18px;
+}
+
+
+.brand-feature p {
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.signup-panel {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 60px 70px;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(4, 17, 39, 0.95),
+            rgba(5, 28, 61, 0.85)
+        );
+}
+
+
+/* =========================
+   SIGNUP CONTAINER
+========================= */
+
+.signup-container {
+
+    width: 100%;
+
+    max-width: 620px;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.signup-heading {
+
+    margin-bottom: 42px;
+}
+
+
+.small-heading {
+
+    color: #d8af4d;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    font-weight: 600;
+}
+
+
+.signup-heading h2 {
+
+    margin-top: 12px;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(38px, 4vw, 52px);
+
+    font-weight: 600;
+
+    color: #ffffff;
+}
+
+
+.signup-heading p {
+
+    margin-top: 12px;
+
+    color: rgba(255, 255, 255, 0.6);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   ACCOUNT CARDS
+========================= */
+
+.account-options {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+.account-card {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    min-height: 150px;
+
+    padding: 30px 35px;
+
+    text-decoration: none;
+
+    color: #ffffff;
+
+    border: 1px solid rgba(216, 175, 77, 0.28);
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(7, 35, 76, 0.95),
+            rgba(3, 17, 38, 0.95)
+        );
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.account-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #d8af4d;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.35),
+        0 0 28px rgba(216, 175, 77, 0.16);
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.account-icon {
+
+    flex-shrink: 0;
+
+    width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(216, 175, 77, 0.65);
+
+    color: #d8af4d;
+
+    font-size: 27px;
+
+    background: rgba(216, 175, 77, 0.05);
+}
+
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.account-card-content {
+
+    flex: 1;
+}
+
+
+.account-card-content h3 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+
+.account-card-content p {
+
+    color: rgba(255, 255, 255, 0.62);
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    max-width: 380px;
+}
+
+
+/* =========================
+   ARROW
+========================= */
+
+.card-arrow {
+
+    color: #d8af4d;
+
+    font-size: 25px;
+
+    transition: transform 0.3s ease;
+}
+
+
+.account-card:hover .card-arrow {
+
+    transform: translateX(7px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.signup-footer {
+
+    text-align: center;
+
+    margin-top: 35px;
+
+    color: rgba(255, 255, 255, 0.5);
+
+    font-size: 13px;
+}
+
+
+.signup-footer a {
+
+    color: #d8af4d;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+.signup-footer a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .signup-page {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .signup-brand {
+
+        min-height: auto;
+
+        padding: 60px 30px;
+    }
+
+
+    .brand-content h1 {
+
+        font-size: 42px;
+    }
+
+
+    .signup-panel {
+
+        min-height: auto;
+
+        padding: 60px 30px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .brand-features {
+
+        gap: 15px;
+    }
+
+
+    .brand-feature p {
+
+        font-size: 8px;
+    }
+
+
+    .account-card {
+
+        padding: 22px;
+
+        gap: 18px;
+    }
+
+
+    .account-icon {
+
+        width: 52px;
+        height: 52px;
+
+        font-size: 22px;
+    }
+
+
+    .account-card-content h3 {
+
+        font-size: 24px;
+    }
+
+
+    .account-card-content p {
+
+        font-size: 11px;
+    }
+
+}

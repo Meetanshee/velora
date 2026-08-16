@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Suggestions | Velora</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/suggestions.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="/" class="logo">
+
+            <img
+                src="/images/velora-ss-logo1.png"
+                alt="Velora"
+            >
+
+        </a>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="suggestion-page">
+
+
+        <!-- HEADING -->
+
+        <section class="suggestion-heading">
+
+            <span class="eyebrow">
+                WE LISTEN
+            </span>
+
+            <h1>
+                Help Us Become
+                <span>Better.</span>
+            </h1>
+
+            <p>
+                Have an idea, suggestion or something
+                you'd like us to improve? Tell us.
+                Your feedback helps us make Velora better.
+            </p>
+
+        </section>
+
+
+        <!-- FORM CARD -->
+
+        <section class="suggestion-card">
+
+            <div class="card-top">
+
+                <div class="suggestion-icon">
+                    ✦
+                </div>
+
+                <div>
+
+                    <span>
+                        YOUR VOICE MATTERS
+                    </span>
+
+                    <h2>
+                        Share Your Suggestion
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <form
+                action="/suggestions"
+                method="POST"
+                class="suggestion-form"
+            >
+
+
+                <!-- NAME -->
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CATEGORY -->
+
+                <div class="form-group">
+
+                    <label for="category">
+                        Suggestion Type
+                    </label>
+
+                    <select
+                        id="category"
+                        name="category"
+                        required
+                    >
+
+                        <option
+                            value=""
+                            selected
+                            disabled
+                        >
+                            Select a category
+                        </option>
+
+                        <option value="product">
+                            Product
+                        </option>
+
+                        <option value="website">
+                            Website
+                        </option>
+
+                        <option value="service">
+                            Service
+                        </option>
+
+                        <option value="delivery">
+                            Delivery
+                        </option>
+
+                        <option value="other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- SUGGESTION -->
+
+                <div class="form-group">
+
+                    <label for="suggestion">
+                        Your Suggestion
+                    </label>
+
+                    <textarea
+                        id="suggestion"
+                        name="suggestion"
+                        rows="7"
+                        maxlength="1000"
+                        placeholder="Tell us what you think..."
+                        required
+                    ></textarea>
+
+                    <div class="character-note">
+                        Maximum 1000 characters
+                    </div>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="submit-button"
+                >
+
+                    Send Suggestion
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+            </form>
+
+
+            <p class="privacy-note">
+                Your suggestion will be sent directly
+                to the Velora team.
+            </p>
+
+        </section>
+
+
+        <!-- BOTTOM MESSAGE -->
+
+        <section class="bottom-message">
+
+            <span>
+                ✦
+            </span>
+
+            <p>
+                Every good idea starts with someone
+                willing to share it.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Velora. Pure. Pristine. Perfect.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

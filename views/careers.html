@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers at Velora</title>
+   <link rel="stylesheet" href="/css/careers.css">
+</head>
+<body>
+    <form action="/careers" method="POST" class="career-form" enctype="multipart/form-data">
+        <h1>Join Our Team</h1>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="position">Position Applying For:</label>
+        <input type="text" id="position" name="position" required>
+
+        <label for="resume">Upload Resume:</label>
+        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+
+        <button type="submit">Submit Application</button>
+    </form>
+</body>
+</html>

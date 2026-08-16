@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Sign In | Velora</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/login.css"
+    >
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <!-- LEFT BRAND PANEL -->
+        <section class="login-brand">
+
+            <div class="brand-content">
+
+                <a href="/" class="brand-logo">
+                    <img
+                        src="/images/velora-ss-logo1.png"
+                        alt="Velora"
+                    >
+                </a>
+
+                <span class="brand-eyebrow">
+                    PREMIUM SPRING WATER
+                </span>
+
+                <div class="brand-divider"></div>
+
+                <h1>
+                    Welcome Back.
+                    <br>
+                    <span>Stay Refreshed.</span>
+                </h1>
+
+                <p class="brand-description">
+                    Sign in to continue your Velora
+                    experience and access your orders,
+                   and personalised benefits.
+                </p>
+
+                <div class="brand-quote">
+                    <span>“</span>
+
+                    <p>
+                        Pure by nature.
+                        Crafted for excellence.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT LOGIN PANEL -->
+        <section class="login-panel">
+
+            <div class="login-container">
+
+                <div class="login-heading">
+
+                    <span class="login-eyebrow">
+                        WELCOME BACK
+                    </span>
+
+                    <h2>
+                        Sign In
+                    </h2>
+
+                    <p>
+                        Enter your account details
+                        to continue.
+                    </p>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+
+                <form
+                    action="/login"
+                    method="POST"
+                    class="login-form"
+                >
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <div class="password-label-row">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <a
+                                href="#"
+                                class="forgot-password"
+                            >
+                                Forgot Password?
+                            </a>
+
+                        </div>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                onclick="togglePassword()"
+                                aria-label="Show password"
+                            >
+                                ◉
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REMEMBER ME -->
+
+                    <div class="remember-row">
+
+                        <label class="remember-label">
+
+                            <input
+                                type="checkbox"
+                                name="remember"
+                            >
+
+                            <span>
+                                Remember me
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- LOGIN BUTTON -->
+
+                    <button
+                        type="submit"
+                        class="login-button"
+                    >
+
+                        Sign In
+
+                        <span>
+                            →
+                        </span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- DIVIDER -->
+
+                <div class="login-divider">
+
+                    <span></span>
+
+                    <p>
+                        NEW TO VELORA?
+                    </p>
+
+                    <span></span>
+
+                </div>
+
+
+                <!-- SIGNUP -->
+
+                <a
+                    href="/signup"
+                    class="signup-button"
+                >
+                    Create an Account
+                </a>
+
+
+                <!-- FOOTER -->
+
+                <div class="login-footer">
+
+                    <a href="/">
+                        ← Back to Velora
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function togglePassword() {
+
+            const password =
+                document.getElementById("password");
+
+            if (password.type === "password") {
+
+                password.type = "text";
+
+            } else {
+
+                password.type = "password";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

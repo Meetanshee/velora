@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Track Order | Velora</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/track-order.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="/" class="logo">
+
+            <img
+                src="/images/velora-ss-logo1.png"
+                alt="Velora"
+            >
+
+        </a>
+
+
+    </header>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="track-page">
+
+
+        <!-- =========================
+             HEADING
+        ========================== -->
+
+        <section class="track-heading">
+
+            <span class="eyebrow">
+                VELORA ORDERS
+            </span>
+
+            <h1>
+                Track Your <span>Order</span>
+            </h1>
+
+            <p>
+                Enter your order ID to check the current
+                status and delivery progress of your order.
+            </p>
+
+
+            <!-- SEARCH BOX -->
+
+            <form
+                class="track-form"
+                action="/track-order"
+                method="GET"
+            >
+
+                <div class="order-input">
+
+                    <span class="input-icon">
+                        #
+                    </span>
+
+                    <input
+                        type="text"
+                        name="orderId"
+                        placeholder="Enter your Order ID"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit">
+                    Track Order
+                    <span>→</span>
+                </button>
+
+            </form>
+
+
+            <p class="example-text">
+                Example: <strong>VL-2026-001245</strong>
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             ORDER CARD
+        ========================== -->
+
+        <section class="order-section">
+
+
+            <div class="order-card">
+
+
+                <!-- ORDER HEADER -->
+
+                <div class="order-header">
+
+                    <div>
+
+                        <span class="small-label">
+                            ORDER ID
+                        </span>
+
+                        <h2>
+                            #VL-2026-001245
+                        </h2>
+
+                        <p>
+                            Placed on 15 August 2026
+                        </p>
+
+                    </div>
+
+
+                    <div class="order-status">
+                        Shipped
+                    </div>
+
+                </div>
+
+
+
+                <!-- PRODUCT -->
+
+                <div class="product-box">
+
+
+
+                    <div class="product-details">
+
+                        <span>
+                            VELORA PREMIUM
+                        </span>
+
+                        <h3>
+                            Premium Spring Water
+                        </h3>
+
+                        <p>
+                            750 ml × 6 Bottles
+                        </p>
+
+                    </div>
+
+
+                    <div class="product-price">
+
+                        <span>
+                            TOTAL
+                        </span>
+
+                        <strong>
+                            ₹1,499
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================
+                     TRACKING TIMELINE
+                ========================== -->
+
+                <div class="tracking-section">
+
+                    <div class="tracking-title">
+
+                        <h2>
+                            Delivery Status
+                        </h2>
+
+                        <span>
+                            In Transit
+                        </span>
+
+                    </div>
+
+
+                    <div class="timeline">
+
+
+                        <!-- CONFIRMED -->
+
+                        <div class="timeline-item completed">
+
+                            <div class="timeline-icon">
+                                ✓
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3>
+                                    Order Confirmed
+                                </h3>
+
+                                <p>
+                                    Your order has been confirmed.
+                                </p>
+
+                                <span>
+                                    15 Aug, 10:32 AM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- PACKED -->
+
+                        <div class="timeline-item completed">
+
+                            <div class="timeline-icon">
+                                ✓
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3>
+                                    Order Packed
+                                </h3>
+
+                                <p>
+                                    Your order has been packed
+                                    and is ready for dispatch.
+                                </p>
+
+                                <span>
+                                    15 Aug, 02:15 PM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- SHIPPED -->
+
+                        <div class="timeline-item current">
+
+                            <div class="timeline-icon">
+                                <span></span>
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3>
+                                    Shipped
+                                    <b>Current</b>
+                                </h3>
+
+                                <p>
+                                    Your order is on its way.
+                                </p>
+
+                                <span>
+                                    16 Aug, 09:20 AM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- OUT FOR DELIVERY -->
+
+                        <div class="timeline-item">
+
+                            <div class="timeline-icon">
+                                4
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3>
+                                    Out for Delivery
+                                </h3>
+
+                                <p>
+                                    Your order will be delivered
+                                    to your address.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- DELIVERED -->
+
+                        <div class="timeline-item">
+
+                            <div class="timeline-icon">
+                                5
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3>
+                                    Delivered
+                                </h3>
+
+                                <p>
+                                    Your order will be delivered
+                                    successfully.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================
+                     DELIVERY INFO
+                ========================== -->
+
+                <div class="delivery-info">
+
+
+                    <div class="delivery-box">
+
+                        <span class="info-icon">
+                            🚚
+                        </span>
+
+                        <div>
+
+                            <span>
+                                EXPECTED DELIVERY
+                            </span>
+
+                            <strong>
+                                18 August 2026
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="delivery-box">
+
+                        <span class="info-icon">
+                            📍
+                        </span>
+
+                        <div>
+
+                            <span>
+                                DELIVERY ADDRESS
+                            </span>
+
+                            <strong>
+                                Indore, Madhya Pradesh
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- =========================
+                 HELP CARD
+            ========================== -->
+
+            <div class="help-card">
+
+                <div>
+
+                    <span>
+                        NEED HELP?
+                    </span>
+
+                    <h3>
+                        Having trouble with your order?
+                    </h3>
+
+                    <p>
+                        Our support team is here to help.
+                    </p>
+
+                </div>
+
+
+                <a href="/contact">
+                    Contact Us
+                    <span>→</span>
+                </a>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Velora. Pure. Pristine. Perfect.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
